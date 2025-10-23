@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroLink Interface | Mind Reading Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="neuro-header">
+            <h1 class="glowing-text">NEUROLINK INTERFACE</h1>
+            <p class="subtitle">Advanced Neural Pattern Recognition System</p>
+        </header>
+
+        <!-- Main Interface -->
+        <main class="main-interface">
+            <!-- Camera Feed Section -->
+            <section class="camera-section">
+                <div class="camera-feed" id="cameraFeed">
+                    <div class="camera-overlay">
+                        <div class="scanning-line"></div>
+                        <div class="neural-grid"></div>
+                    </div>
+                    <video id="webcam" autoplay muted></video>
+                </div>
+                <div class="camera-status">
+                    <span id="cameraStatus">🔴 CAMERA OFFLINE</span>
+                    <button id="startCamera" class="neuro-button">ACTIVATE NEURAL SCAN</button>
+                </div>
+            </section>
+
+            <!-- Thought Input -->
+            <section class="input-section">
+                <h3>FOCUS ON A RANDOM OBJECT IN THE ROOM</h3>
+                <p>Keep thinking about it while we analyze your neural patterns...</p>
+                <div class="thought-input">
+                    <input type="text" id="thoughtInput" placeholder="Type anything here to establish baseline patterns..." readonly>
+                    <div class="typing-analysis">
+                        <span id="typingPattern">Analyzing keystroke dynamics...</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analysis Results -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h3>NEURAL ANALYSIS COMPLETE</h3>
+                <div class="result-card">
+                    <div class="brain-waves">
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                    </div>
+                    <p id="predictionResult">Processing thought patterns...</p>
+                    <div class="confidence-meter">
+                        <div class="confidence-fill" id="confidenceFill"></div>
+                        <span id="confidenceText">87% Confidence</span>
+                    </div>
+                </div>
+                <button id="resetButton" class="neuro-button">ANALYZE ANOTHER THOUGHT</button>
+            </section>
+
+            <!-- Technical Display -->
+            <section class="tech-display">
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <span class="tech-label">NEURAL ACTIVITY</span>
+                        <div class="tech-value" id="neuralActivity">---</div>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-label">OCULAR FOCUS</span>
+                        <div class="tech-value" id="ocularFocus">---</div>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-label">COGNITIVE LOAD</span>
+                        <div class="tech-value" id="cognitiveLoad">---</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="neuro-footer">
+            <p>NeuroLink Interface v2.4 | Experimental Technology</p>
+            <p class="warning">⚠️ Do not use for medical diagnosis</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

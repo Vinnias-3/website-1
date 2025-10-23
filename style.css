@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #0c0c0c, #1a1a2e, #16213e);
+    color: #00ff88;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+.neuro-header {
+    text-align: center;
+    padding: 30px 0;
+    border-bottom: 1px solid #00ff88;
+    margin-bottom: 40px;
+}
+
+.glowing-text {
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88, 0 0 30px #00ff88;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #88ffaa;
+    margin-top: 10px;
+}
+
+/* Camera Section */
+.camera-section {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.camera-feed {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: #000;
+    border: 2px solid #00ff88;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#webcam {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.camera-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.scanning-line {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #00ff88;
+    top: 50%;
+    animation: scan 3s linear infinite;
+    box-shadow: 0 0 10px #00ff88;
+}
+
+.neural-grid {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: 
+        linear-gradient(90deg, transparent 95%, rgba(0, 255, 136, 0.1) 100%),
+        linear-gradient(0deg, transparent 95%, rgba(0, 255, 136, 0.1) 100%);
+    background-size: 50px 50px;
+}
+
+/* Input Section */
+.input-section {
+    background: rgba(0, 255, 136, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #00ff88;
+    margin-bottom: 30px;
+}
+
+.thought-input {
+    margin-top: 20px;
+}
+
+#thoughtInput {
+    width: 100%;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #00ff88;
+    border-radius: 5px;
+    color: #00ff88;
+    font-size: 1.1rem;
+}
+
+.typing-analysis {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #88ffaa;
+}
+
+/* Results Section */
+.results-section {
+    background: rgba(255, 0, 128, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #ff0080;
+    margin-bottom: 30px;
+}
+
+.result-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.brain-waves {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+}
+
+.wave {
+    width: 30px;
+    height: 20px;
+    background: #ff0080;
+    border-radius: 50%;
+    animation: wave 1.5s ease-in-out infinite;
+}
+
+.wave:nth-child(2) { animation-delay: 0.2s; }
+.wave:nth-child(3) { animation-delay: 0.4s; }
+
+.confidence-meter {
+    width: 100%;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.confidence-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff0080, #00ff88);
+    border-radius: 10px;
+    width: 0%;
+    transition: width 2s ease-in-out;
+}
+
+/* Tech Display */
+.tech-display {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #00ff88;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.tech-item {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 255, 136, 0.1);
+    border-radius: 5px;
+}
+
+.tech-label {
+    font-size: 0.8rem;
+    color: #88ffaa;
+}
+
+.tech-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Buttons */
+.neuro-button {
+    background: linear-gradient(45deg, #00ff88, #0088ff);
+    border: none;
+    padding: 15px 30px;
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.neuro-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ff88;
+}
+
+/* Footer */
+.neuro-footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #00ff88;
+    margin-top: 40px;
+    color: #88ffaa;
+}
+
+.warning {
+    color: #ff4444;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/* Animations */
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88, 0 0 30px #00ff88; }
+    to { text-shadow: 0 0 20px #00ff88, 0 0 30px #00ff88, 0 0 40px #00ff88; }
+}
+
+@keyframes scan {
+    0% { top: 0%; }
+    50% { top: 100%; }
+    100% { top: 0%; }
+}
+
+@keyframes wave {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(0.3); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .glowing-text { font-size: 2rem; }
+    .camera-feed { height: 300px; }
+    .tech-grid { grid-template-columns: 1fr; }
+}
